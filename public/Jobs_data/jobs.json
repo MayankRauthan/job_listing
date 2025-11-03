@@ -1,0 +1,28 @@
+{
+    "jobs": [
+        {
+        "id": 1,
+        "title": "Software Engineer",
+        "salary": "$85000",
+        "company": "Tech Solutions",
+        "location": "New York, NY",
+        "description": "Develop and maintain web applications."
+        },
+        {
+        "id": 2,
+        "title": "Data Analyst",
+        "company": "Data Insights",
+        "salary": "$75000",
+        "location": "San Francisco, CA",
+        "description": "Analyze data to help drive business decisions."
+        },
+        {
+        "id": 3,
+        "title": "Product Manager",
+        "company": "Innovatech",
+        "salary": "$95000",
+        "location": "Austin, TX",
+        "description": "Lead product development from conception to launch."
+        }
+    ]
+}
